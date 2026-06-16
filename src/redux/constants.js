@@ -1,4 +1,4 @@
-export const BASE_URL = "https://vercel-backend-hfgz.onrender.com";
+export const BASE_URL = "https://backend-1-6jbk.onrender.com";
 
 export const USERS_URL = `${BASE_URL}/api/users`;
 export const CATEGORY_URL = `${BASE_URL}/api/category`;
